@@ -14,6 +14,7 @@ import { TypeOrmModule } from '@nestjs/typeorm';
         username: 'admin',
         password: '!Boin30311',
         database: 'twitter',
+        ssl: { rejectUnauthorized: false },
         autoLoadEntities: true,
         synchronize: false,
       }),
